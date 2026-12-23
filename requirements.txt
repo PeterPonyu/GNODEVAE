@@ -1,4 +1,4 @@
-torch>=1.13.0
+torch>=1.13.0,<2.16
 torch-geometric>=2.0.0
 scanpy>=1.8.0
 anndata>=0.8.0
