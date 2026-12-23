@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gnodevae"
-version = "0.0.6"
+version = "0.0.7"
 description = "A Graph-Based ODE-VAE Enhances Clustering for Single-Cell Data"
 readme = "README.md"
 license = {text = "MIT"}
@@ -25,7 +25,7 @@ classifiers = [
 ]
 requires-python = ">=3.9"
 dependencies = [
-  "torch>=1.13.0",
+  "torch>=1.13.0,<2.16",  # PyTorch Geometric 2.8.1 still needs torch.jit.script, removed in 2.16
   "torch-geometric>=2.0.0",
   "scanpy>=1.8.0",
   "anndata>=0.8.0",
